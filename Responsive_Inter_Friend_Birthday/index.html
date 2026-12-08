@@ -1,0 +1,519 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Happy Birthday Chandrakala ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="floating-hearts">
+    <span>♥</span>
+    <span>♡</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>♥</span>
+  </div>
+
+  <!-- 1. PIN PAGE -->
+
+  <section class="page active" id="lockPage">
+
+    <div class="container">
+
+      <div class="big-emoji">🔐</div>
+
+      <p class="eyebrow">A little surprise is waiting</p>
+
+      <h1>Only for You</h1>
+
+      <p>
+        Some memories are too special to be opened by just anyone.
+      </p>
+
+      <input
+        type="password"
+        id="pinInput"
+        placeholder="Enter secret PIN"
+      >
+
+      <button type="button" id="unlockBtn">
+        Unlock My Surprise ♥
+      </button>
+
+      <p id="pinError" class="error"></p>
+
+    </div>
+
+  </section>
+
+
+  <!-- 2. WELCOME PAGE -->
+
+  <section class="page" id="welcomePage">
+
+    <div class="container">
+
+      <div class="big-emoji">🎂</div>
+
+      <p class="eyebrow">A day made just for you</p>
+
+      <h1>Happy Birthday!</h1>
+
+      <h2 class="friend-name">Chandrakala</h2>
+
+      <p>
+        Today is not just your birthday.
+        It's a celebration of the beautiful person you are.
+      </p>
+
+      <button type="button" data-next="memoryPage">
+        Let's Begin ♥
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- 3. SIX PHOTO MEMORIES -->
+
+  <section class="page" id="memoryPage">
+
+    <div class="container memory-container">
+
+      <p class="eyebrow">
+        A little journey through our memories
+      </p>
+
+      <h1 class="script-heading">
+        Some Sweet Moments
+      </h1>
+
+      <p class="memory-subtitle">
+        Swipe the cards and relive our memories
+      </p>
+
+      <div class="photo-stage" id="photoStage">
+
+        <button type="button" class="photo-card" aria-label="Photo 1">
+          <img src="images/photo1.jpg" alt="Friendship memory 1">
+          <span class="photo-caption">Our Beginning ❤️</span>
+        </button>
+
+        <button type="button" class="photo-card" aria-label="Photo 2">
+          <img src="images/photo2.jpg" alt="Friendship memory 2">
+          <span class="photo-caption">Crazy Moments ✨</span>
+        </button>
+
+        <button type="button" class="photo-card" aria-label="Photo 3">
+          <img src="images/photo3.jpg" alt="Friendship memory 3">
+          <span class="photo-caption">Our Little World 💗</span>
+        </button>
+
+        <button type="button" class="photo-card" aria-label="Photo 4">
+          <img src="images/photo4.jpg" alt="Friendship memory 4">
+          <span class="photo-caption">Endless Laughter 🌸</span>
+        </button>
+
+        <button type="button" class="photo-card" aria-label="Photo 5">
+          <img src="images/photo5.jpg" alt="Friendship memory 5">
+          <span class="photo-caption">Forever Memories 🥹</span>
+        </button>
+
+        <button type="button" class="photo-card" aria-label="Photo 6">
+          <img src="images/photo6.jpg" alt="Friendship memory 6">
+          <span class="photo-caption">Forever Three 🌙</span>
+        </button>
+
+      </div>
+
+      <div class="photo-controls">
+
+        <button type="button" id="photoPrev" class="circle-btn">
+          ‹
+        </button>
+
+        <span id="photoCounter">1 / 6</span>
+
+        <button type="button" id="photoNext" class="circle-btn">
+          ›
+        </button>
+
+      </div>
+
+      <p class="memory-message">
+        Six years of friendship are almost here…
+        and our story is still being written. ❤️
+      </p>
+
+      <button type="button" data-next="balloonPage">
+        Continue ♥
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- 4. FRIENDSHIP HEARTS -->
+
+  <section class="page" id="balloonPage">
+
+    <div class="container">
+
+      <p class="eyebrow">
+        Four little notes from my heart
+      </p>
+
+      <h1 class="script-heading">
+        A Few Words for You
+      </h1>
+
+      <p>
+        Touch each glowing heart to unlock a special message. ❤️
+      </p>
+
+      <div class="heart-area">
+
+        <button type="button" class="heart-item">
+          <span>♥</span>
+          <small>Our Journey</small>
+        </button>
+
+        <button type="button" class="heart-item">
+          <span>♥</span>
+          <small>Our Memories</small>
+        </button>
+
+        <button type="button" class="heart-item">
+          <span>♥</span>
+          <small>Our Trio</small>
+        </button>
+
+        <button type="button" class="heart-item">
+          <span>♥</span>
+          <small>Forever Us</small>
+        </button>
+
+      </div>
+
+      <div class="heart-message-box">
+
+        <div class="message-heart">♡</div>
+
+        <p id="balloonMessage">
+          Choose a heart and discover a message waiting just for you. 💌
+        </p>
+
+      </div>
+
+      <p id="balloonCount">
+        0 / 4 messages discovered
+      </p>
+
+      <button
+        type="button"
+        id="balloonContinue"
+        class="hidden"
+        data-next="scratchPage"
+      >
+        Continue to the next surprise ♥
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- 5. SCRATCH CARD -->
+
+  <section class="page" id="scratchPage">
+
+    <div class="container">
+
+      <p class="eyebrow">A secret message for you</p>
+
+      <h1 class="script-heading">
+        A Little Birthday Wish
+      </h1>
+
+      <p>
+        Scratch the card gently to reveal your surprise.
+      </p>
+
+      <div class="scratch-card">
+
+        <div class="scratch-message">
+
+          <span>💗</span>
+
+          <h2>Our Friendship Is Priceless!</h2>
+
+          <p>
+            Almost six years of memories, laughter and love.
+            And many more to come!
+          </p>
+
+        </div>
+
+        <canvas id="scratchLayer"></canvas>
+
+      </div>
+
+      <p id="scratchHint">
+        Scratch here to reveal your message ✨
+      </p>
+
+      <button
+        type="button"
+        id="scratchContinue"
+        class="hidden"
+        data-next="giftPage"
+      >
+        Open Your Gift ♥
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- 6. GIFT -->
+
+  <section class="page" id="giftPage">
+
+    <div class="container">
+
+      <p class="eyebrow">A gift wrapped with love</p>
+
+      <h1 class="script-heading">
+        Something Special
+      </h1>
+
+      <p>Tap the gift box to open it. 🎁</p>
+
+      <div
+        id="giftBox"
+        class="gift-box"
+        role="button"
+        tabindex="0"
+        aria-label="Open gift"
+      >
+
+        <div class="gift-lid"></div>
+        <div class="gift-body"></div>
+        <div class="gift-ribbon"></div>
+        <div class="gift-bow">♡</div>
+
+      </div>
+
+      <p id="giftMessage" class="message hidden">
+        If I could gift you one thing, it would be the ability
+        to see yourself through my eyes.
+        Then you'd know how special you are. ❤️
+      </p>
+
+      <button
+        type="button"
+        id="giftContinue"
+        class="hidden"
+        data-next="letterPage"
+      >
+        Read Your Letter ♥
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- 7. LETTER -->
+
+  <section class="page" id="letterPage">
+
+    <div class="container">
+
+      <p class="eyebrow">Words straight from my heart</p>
+
+      <h1 class="script-heading">
+        A Letter for You
+      </h1>
+
+      <div class="letter">
+
+        <p>My dearest Chandrakala, ❤️</p>
+
+        <p>
+          Happy Birthday, my girl!
+          I wish I could collect all the happiness in this world
+          and place it right in your hands.
+        </p>
+
+        <p>
+          Can you believe it?
+          Our friendship is about to enter its 6th year!
+          Six years of silly talks, endless laughter,
+          unforgettable memories, little fights,
+          and moments that I will always keep close to my heart.
+        </p>
+
+        <p>
+          From our intermediate college days to everything
+          that came after, you have been part of a chapter
+          I never want to forget.
+          Our trio has a special place in my heart.
+        </p>
+
+        <p>
+          No matter how busy life gets or how far our paths take us,
+          those beautiful memories will always belong to us.
+        </p>
+
+        <p>
+          We have so many more birthdays to celebrate,
+          so many places to explore, so many pictures to take,
+          and so many memories left to create.
+        </p>
+
+        <p>
+          Thank you for being you.
+          Keep smiling, keep shining, and never forget
+          how loved you are.
+        </p>
+
+        <p>
+          Here's to almost six years of us,
+          and a lifetime of friendship ahead. 🥹❤️
+        </p>
+
+        <p class="signature">
+          With endless love,<br>
+          <strong>Teju ❤️</strong>
+        </p>
+
+      </div>
+
+      <button type="button" data-next="cakePage">
+        Make a Wish 🎂
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- 8. CAKE -->
+
+  <section class="page" id="cakePage">
+
+    <div class="container">
+
+      <p class="eyebrow">Your special moment</p>
+
+      <h1 class="script-heading">
+        Make a Wish!
+      </h1>
+
+      <p>
+        Close your eyes, make a beautiful wish
+        and tap the flame. 🕯️
+      </p>
+
+      <div class="cake">
+
+        <div class="candle">
+
+          <button
+            type="button"
+            id="flame"
+            class="flame"
+            aria-label="Blow out candle"
+          ></button>
+
+        </div>
+
+        <div class="cake-top"></div>
+        <div class="cake-middle"></div>
+        <div class="cake-bottom"></div>
+
+      </div>
+
+      <p id="wishMessage" class="message"></p>
+
+      <button
+        type="button"
+        id="cakeContinue"
+        class="hidden"
+        data-next="finalPage"
+      >
+        One Last Surprise ♥
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- 9. FINAL PAGE -->
+
+  <section class="page" id="finalPage">
+
+    <div class="container">
+
+      <div class="big-emoji">🎉🎂❤️</div>
+
+      <p class="eyebrow">
+        A little reminder of how special you are
+      </p>
+
+      <h1 class="script-heading">
+        Happy Birthday!
+      </h1>
+
+      <h2 class="friend-name">
+        Chandrakala
+      </h2>
+
+      <p class="final-message">
+        Almost six years behind us,
+        countless memories between us,
+        and a lifetime of beautiful moments still waiting for us.
+      </p>
+
+      <h2 class="final-highlight">
+        Our friendship is my favourite forever story. ❤️
+      </h2>
+
+      <p>
+        Stay happy. Stay blessed. Keep shining. 🌙
+      </p>
+
+      <p class="signature">
+        With love,<br>
+        Teju ❤️
+      </p>
+
+      <button type="button" id="replayBtn">
+        Relive Our Memories ↻
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
